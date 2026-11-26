@@ -1,0 +1,9 @@
+build/
+cmake-build-*/
+*.exe
+*.o
+*.obj
+.vs/
+.vscode/
+data/*.gz
+data/*.itch
